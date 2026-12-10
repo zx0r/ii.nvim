@@ -1,21 +1,21 @@
 # ii.nvim
 
 <p align="center">
-  <a href="assets/video/ii-demo.mp4">
-    <img src="assets/gif/ii-preview.gif" alt="ii.nvim demo" style="border-radius: 8px; max-width: 100%;" />
+  <a href="https://github.com/zx0r/ii.nvim/blob/media/assets/video/ii-demo.mp4">
+    <img src="https://raw.githubusercontent.com/zx0r/ii.nvim/media/assets/gif/ii-preview.gif" alt="ii.nvim demo" style="border-radius: 8px; max-width: 100%;" />
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/images/nvim.webp" alt="ii Neovim preview" style="border-radius: 8px; max-width: 100%;" />
+  <img src="https://raw.githubusercontent.com/zx0r/ii.nvim/media/assets/images/nvim.webp" alt="ii Neovim preview" style="border-radius: 8px; max-width: 100%;" />
 </p>
 
 <p align="center">
-  <img src="assets/images/fmt.webp" alt="ii formats preview" style="border-radius: 8px; max-width: 100%;" />
+  <img src="https://raw.githubusercontent.com/zx0r/ii.nvim/media/assets/images/fmt.webp" alt="ii formats preview" style="border-radius: 8px; max-width: 100%;" />
 </p>
 
 <p align="center">
-  <img src="assets/images/tmux.webp" alt="ii tmux preview" style="border-radius: 8px; max-width: 100%;" />
+  <img src="https://raw.githubusercontent.com/zx0r/ii.nvim/media/assets/images/tmux.webp" alt="ii tmux preview" style="border-radius: 8px; max-width: 100%;" />
 </p>
 
 Terminal graphical coprocessor integration for Neovim. Renders math formulas, Mermaid diagrams, Vega/Plotly charts, SVGs, and Jupyter Notebooks inline using the Kitty Graphics Protocol (KGP) and Sixel.
